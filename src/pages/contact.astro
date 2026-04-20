@@ -1,0 +1,19 @@
+---
+import { Image } from "astro:assets";
+import chickengif from "../assets/images/chickengif.gif";
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout>
+	<div class="p-4 max-w-l sm:p-8 text-center">
+		<p>Hit us up for bookings or a workshop quote at</p>
+		<br /><p><b>chickenbigimprov@gmail.com </b></p>
+		<br /><p>or on instagram at</p>
+		<br /><p><b>@chickenbigimprov</b></p>
+		<Image
+			class="mx-auto h-30 w-30 p-4"
+			src={chickengif}
+			alt="Gif of chicken cooking"
+		/>
+	</div>
+</BaseLayout>

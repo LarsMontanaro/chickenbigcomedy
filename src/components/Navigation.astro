@@ -1,0 +1,30 @@
+---
+const routes = [
+  { text: "about", href: "/" },
+  // { text: "shows", href: "/shows/" },
+  // { text: "workshops", href: "/workshops/" },
+  { text: "contact", href: "/contact/" },
+];
+
+const pathname = Astro.url.pathname;
+const isActive = (route: any) => {
+  if (pathname.includes(route.text)) {
+    return true;
+  } else if (route.text === "about" && pathname === "/") {
+    return true;
+  }
+};
+---
+
+<div class="width-full flex flex-row text-sm sm:static sm:text-lg">
+  {
+    routes.map((route) => (
+      <a
+        class={`grow basis-0 text-center p-2 font-bold uppercase hover:cursor-pointer hover:bg-cb-yellow ${isActive(route) && "bg-cb-yellow"} sm:inline-block sm:p-4`}
+        href={route.href}
+      >
+        {route.text}
+      </a>
+    ))
+  }
+</div>

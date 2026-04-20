@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-work-sans);
+  --font-title: var(--font-gloock);
+
+  --color-cb-blue: #13093C;
+  --color-cb-yellow: #FFFC03;
+}

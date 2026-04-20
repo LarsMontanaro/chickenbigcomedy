@@ -1,0 +1,15 @@
+---
+import { Image } from "astro:assets";
+import banner from "../assets/images/banner.png";
+---
+
+<header class="bg-cb-blue text-white width-full" transition:persist>
+  <div class="relative">
+    <Image src={banner} alt="Chicken Big Banner" />
+    <p
+      class="font-title max-w-3xl mx-auto text-cb-yellow text-6xl sm:text-9xl absolute -bottom-2 sm:-bottom-4 sm:left-[8%]"
+    >
+      chicken big
+    </p>
+  </div>
+</header>

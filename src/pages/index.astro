@@ -1,17 +1,43 @@
 ---
+import BaseLayout from "../layouts/BaseLayout.astro";
 
+import ChickenBigInstagramEmbed from "../components/ChickenBigInstagramEmbed.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout>
+	<div class="sm:flex sm:flex-row">
+		<div class="p-4 max-w-l sm:p-8">
+			<p>
+				<b>Chicken Big</b> (Tej Khanna, Ibhan Kulkarni, and Lars Montanaro) is a Brooklyn-based
+				comedy trio that produces and performs improv, clown, and experimental comedy
+				experiences.
+			</p>
+			<br />
+			<p>
+				They are a house team at the Brooklyn Comedy Collective and have been
+				featured performers at Second City NYC, UCB, Asylum NYC, The PIT, iO
+				Chicago, The Annoyance, and Logan Square Improv.
+			</p>
+			<br />
+			<p>
+				featured in:
+				<br />America's Got Talent ('25)
+				<br />New York Comedy Fest ('23 - '25)
+				<br />Fun and Dumb Improv Festival ('22 - '26)
+				<br />THAT SHOW with Chris Gethard ('24 - '25)
+				<br />iO Fest - Chicago ('24)
+				<br />PhysFest NYC ('24)
+				<br />Union Improv Festival ('22)
+				<br />BCC Weekly Performers ('21 - now!)
+			</p>
+			<br />
+			<p>
+				Hit them up for booking at <a
+					class="text-cb-blue underline"
+					href="mailto:chickenbigimprov@gmail.com">chickenbigimprov@gmail.com</a
+				>!
+			</p>
+		</div>
+		<ChickenBigInstagramEmbed />
+	</div>
+</BaseLayout>

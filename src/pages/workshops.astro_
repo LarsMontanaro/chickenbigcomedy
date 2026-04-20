@@ -1,0 +1,25 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout>
+	<div class="sm:flex sm:flex-row">
+		<div class="p-4 max-w-l sm:p-8">
+			<p>
+				<b>Chicken Big</b> offers improv and performance workshops for all levels.
+				Our improv pedagogy follows the approach popularized by Mick Napier then brought
+				to Brooklyn by Philip Markle of the Brooklyn Comedy Collective. Our clown
+				pedagogy is composed from a collection of teachers, including Avner Eisenberg,
+				Jean Taylor, and Carlo Jacucci.
+			</p>
+			<br />
+			<p>
+				Chicken Big has taught workshops at The Brooklyn Comedy Collective,
+				Oberlin College, and New York University. The members of Chicken Big
+				have experience teaching improv, standup, and clown at The New School,
+				New York University, PhysFest NYC @ the Stella Adler Studios, and Pump
+				Up: The Jam.
+			</p>
+		</div>
+	</div>
+</BaseLayout>
